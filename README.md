@@ -1,3 +1,12 @@
+# 💫 Hi 👋, I'm Bhushan Deshmukh.
+**A passionate QA || DevOps Engineer**
+
+Email Me 👉 ✉️ **bhushandeshmukh50@gmail.com**. 😊😊
+
+- 🔭 **I’m currently working on:** Banking Domain Project
+- 🌱 **I’m currently learning:** DevOps AND AWS cloud
+- 👯 **I’m looking to collaborate on:** SBI ATM Project
+- ⚡ **Fun fact:** I Love Tech and Tech Love Me
 # 💫 About Me:
 🚀 Turning Ideas into Automated Deployments<br>☁️ DevOps Engineer | QA Background<br>🔧 CI/CD | Docker | Kubernetes | AWS | Linux | Git | Jenkins<br>📈 Learning Every Day | Growing Through Automation
 
@@ -8,6 +17,11 @@
 ![](https://github-readme-stats.shion.dev/api?username=bhush12&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=bhush12&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=bhush12&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<!-- Snake Game Repo View -->
+
+<div align="center">
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+</div>
 
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=bhush12&theme=radical&no-frame=false&no-bg=true&margin-w=4)
